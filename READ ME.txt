@@ -1,0 +1,42 @@
+LOST & BOOM
+A three-player co-op game about ticking suitcases.
+
+Unzip the whole folder first. Don't run it from inside the zip.
+Only one of you needs this folder. The other two only need a browser.
+
+SAME WI-FI OR SAME LAN
+1. Double-click "PLAY - same Wi-Fi". If Windows shows a blue "protected your PC"
+   box, choose More info, then Run anyway.
+2. Windows may ask about the firewall. Tick both boxes and choose Allow.
+3. Your browser opens the game. Click "Open a new room".
+4. The room shows an address, such as 192.168.1.23:3000. Your two friends type it
+   in their browser and press the red "Join" button.
+5. Sitting in one room? Tick "We are all sitting in the same room" and just talk.
+   In different rooms? Everyone clicks "Turn mic on". For friends the browser shows
+   a warning page first: choose Advanced, then Continue. That is normal here.
+6. Keep the black window open while you play. Closing it ends the game.
+
+If a friend's browser can't open the address:
+- Check that all three are on the same Wi-Fi, and not on a guest Wi-Fi.
+- Use http:// in front, not https://. Example: http://192.168.1.23:3000
+- If you pressed Cancel on the firewall box: open Windows Security, Firewall,
+  "Allow an app through firewall", and tick both boxes for Node.js.
+- Try the other address, if the black window shows more than one.
+
+FRIENDS IN ANOTHER HOUSE
+1. Double-click "PLAY - over the internet" and wait for the link.
+2. Click "Open a new room", then "Copy link for friends", and send it to them.
+3. Everyone clicks "Turn mic on". The link is new each time you start the game.
+
+HOW TO PLAY
+The video opens the first time. Later, press "How to play" on the first page.
+Campaign, Endless and Custom: Blink can't see, Muffle can't hear, Hush can't speak.
+X-ray: the Defuser sees the outside, the Scanner sees the inside, the Expert has the
+rule book. You can switch on the harder twists one by one, or a secret traitor.
+"Practise alone" lets you play all three. Switch with keys 1, 2 and 3.
+
+FOR DEVELOPERS
+The game is in the "game" folder. Rules: game/public/shared. Tests: node --test.
+Any Node.js host can run it with "npm install" and "npm start".
+
+Included software: Node.js (MIT), cloudflared (Apache 2.0), three.js (MIT), ws (MIT).
